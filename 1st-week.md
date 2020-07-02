@@ -9,7 +9,7 @@
 解説
 
 - PlayerPrefs は Unity が用意している最も簡単なデータ保存の仕組みです
-- PlayerPrefs はキーを指定して Set?? でデータを保存、Get?? でデータを読み出せる
+- PlayerPrefs はキーを指定して SetXXXX でデータを保存、GetXXXX でデータを読み出せる
 - データ型は int, float, string のデータが保存できる
 - PlayerPrefs でデータを保存するとプラットフォームに応じて適切な場所にデータを保存する。なお Windows または Windows 上の Unity Editor の場合はレジストリに保存される
 
